@@ -1,9 +1,7 @@
 package com.programacion.reactiva;
 
-import java.awt.image.AreaAveragingScaleFilter;
 import java.util.ArrayList;
 import java.util.HashMap;
-import java.util.List;
 
 public class ReporteTransacciones {
 

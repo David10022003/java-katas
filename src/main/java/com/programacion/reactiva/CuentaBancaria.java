@@ -14,7 +14,7 @@ public class CuentaBancaria {
 
     public boolean depositar(double monto) {
         if(monto <= 0) {
-            System.out.println("El monto minimo para depositar es de 1");
+            System.out.println("El monto monto para depositar debe ser mayor a 0");
             return false;
         }
         saldo += monto;

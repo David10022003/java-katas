@@ -1,8 +1,8 @@
 package com.programacion.reactiva;
 
 public class Transaccion {
-    private String cliente;
-    private double monto;
+    private final String cliente;
+    private final double monto;
 
     public Transaccion(String cliente, double monto) {
         this.cliente = cliente;

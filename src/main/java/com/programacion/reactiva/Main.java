@@ -32,16 +32,14 @@ public class Main {
         cuentaBancaria2.retirar(500);
 
         //Crear transacciones
-        /*for (int i = 0; i<4; i++) {
+        for (int i = 0; i<4; i++) {
             transacciones.add(new Transaccion("Pepito", 1000000 + Math.random() * (20000000 - 1000000 + 1) ));
             transacciones.add(new Transaccion("Oracio",1000000 + Math.random() * (20000000 - 1000000 + 1)  ));
             transacciones.add(new Transaccion("Pedro", 1000000 + Math.random() * (20000000 - 1000000 + 1) ));
             transacciones.add(new Transaccion("Pablo", 1000000 + Math.random() * (20000000 - 1000000 + 1) ));
             transacciones.add(new Transaccion("Claude", 1000000 + Math.random() * (20000000 - 1000000 + 1) ));
-        }*/
+        }
 
-        transacciones.add(new Transaccion("Pepito", 1000000 + Math.random() * (20000000 - 1000000 + 1) ));
-        transacciones.add(new Transaccion("Oracio",1000000 + Math.random() * (20000000 - 1000000 + 1)  ));
 
         reporte = new ReporteTransacciones(transacciones);
 
