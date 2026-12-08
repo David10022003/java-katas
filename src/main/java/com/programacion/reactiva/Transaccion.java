@@ -17,10 +17,4 @@ public class Transaccion {
     public double getMonto() {
         return monto;
     }
-    public void setCliente(String cliente) {
-        this.cliente = cliente;
-    }
-    public void setMonto(double monto) {
-        this.monto = monto;
-    }
 }

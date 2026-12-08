@@ -13,7 +13,7 @@ public class CuentaBancaria {
     }
 
     public boolean depositar(double monto) {
-        if(monto < 1) {
+        if(monto <= 0) {
             System.out.println("El monto minimo para depositar es de 1");
             return false;
         }
@@ -23,8 +23,8 @@ public class CuentaBancaria {
     }
 
     public boolean retirar(double monto) {
-        if(monto < 1 || monto > saldo) {
-            System.out.println("Debe ingresar un monto valido para retirar");
+        if(monto <= 0 || monto > saldo) {
+            System.out.println("Debe ingresar un monto valido para retirar o tiene saldo insuficiente");
             return false;
         }
         saldo -= monto;
