@@ -78,7 +78,7 @@ public class ReporteTransacciones {
     public String obtenerResumenTransacciones() {
         String salida = "";
         for (Transaccion transaccion : transacciones)
-            salida += "Transacción: " + transaccion.getCliente() + " $" + String.format("%,.2f%n", transaccion.getMonto()) + "\n";
+            salida += "Transacción: " + transaccion.getCliente() + " $" + String.format("%,.2f%n", transaccion.getMonto());
         return salida;
     }
 }

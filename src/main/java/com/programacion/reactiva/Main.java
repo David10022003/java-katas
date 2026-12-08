@@ -10,9 +10,9 @@ public class Main {
 
     public static void main(String[] args) {
 
-        //Atributos
-        CuentaBancaria cuentaBancaria = new CuentaBancaria("David", "1234567890");
-        CuentaBancaria cuentaBancaria2 = new CuentaBancaria("Claude", "0987654321");
+        //Variables
+        final CuentaBancaria cuentaBancaria = new CuentaBancaria("David", "1234567890");
+        final CuentaBancaria cuentaBancaria2 = new CuentaBancaria("Claude", "0987654321");
         ArrayList<Transaccion> transacciones = new ArrayList<>();
         ReporteTransacciones reporte;
 
@@ -32,13 +32,16 @@ public class Main {
         cuentaBancaria2.retirar(500);
 
         //Crear transacciones
-        for (int i = 0; i<4; i++) {
+        /*for (int i = 0; i<4; i++) {
             transacciones.add(new Transaccion("Pepito", 1000000 + Math.random() * (20000000 - 1000000 + 1) ));
             transacciones.add(new Transaccion("Oracio",1000000 + Math.random() * (20000000 - 1000000 + 1)  ));
             transacciones.add(new Transaccion("Pedro", 1000000 + Math.random() * (20000000 - 1000000 + 1) ));
             transacciones.add(new Transaccion("Pablo", 1000000 + Math.random() * (20000000 - 1000000 + 1) ));
             transacciones.add(new Transaccion("Claude", 1000000 + Math.random() * (20000000 - 1000000 + 1) ));
-        }
+        }*/
+
+        transacciones.add(new Transaccion("Pepito", 1000000 + Math.random() * (20000000 - 1000000 + 1) ));
+        transacciones.add(new Transaccion("Oracio",1000000 + Math.random() * (20000000 - 1000000 + 1)  ));
 
         reporte = new ReporteTransacciones(transacciones);
 
@@ -55,7 +58,7 @@ public class Main {
        if (mayorMonto == null)
            System.out.println("No hay transacciones realizadas");
        else
-            System.out.printf("Transacción más grande: " +mayorMonto.getCliente() + "%,.2f%n", reporte.obtenerMontoTotal());
+            System.out.printf("Transacción más grande: " +mayorMonto.getCliente() + " $ %,.2f%n", mayorMonto.getMonto());
        System.out.println("-----------------------------------------------------------------------");
 
         System.out.println("Superan 10 millones: ");
@@ -78,13 +81,11 @@ public class Main {
         System.out.println("-----------------------------------------------------------------------");
 
         Transaccion[] top3montos = reporte.obtenerTop3();
-        if(top3montos[0] == null)
-            System.out.println("No hay transacciones");
-        else {
-            System.out.println("Top 3 montos mas altos: ");
-            for (Transaccion top3monto : top3montos) {
-                System.out.printf(top3monto.getCliente() + " $" + "%,.2f%n", top3monto.getMonto());
-            }
+        System.out.println("Top 3 montos mas altos: ");
+        for (Transaccion top3monto : top3montos) {
+            if(top3monto == null)
+                continue;
+            System.out.printf(top3monto.getCliente() + " $" + "%,.2f%n", top3monto.getMonto());
         }
         System.out.println("-----------------------------------------------------------------------");
     }
