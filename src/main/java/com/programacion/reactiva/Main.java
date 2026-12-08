@@ -44,7 +44,7 @@ public class Main {
         reporte = new ReporteTransacciones(transacciones);
 
 
-        System.out.println("-----------------------------------------------------------------------");
+        System.out.println("-------------------------------------------------------------------------");
 
         System.out.println(reporte.obtenerResumenTransacciones());
         System.out.println("-----------------------------------------------------------------------");
