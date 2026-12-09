@@ -69,10 +69,6 @@ public class ReporteTransacciones {
         return top3;
     }
 
-    public void setTransacciones(ArrayList<Transaccion> transacciones) {
-        this.transacciones = transacciones;
-    }
-
     public String obtenerResumenTransacciones() {
         String salida = "";
         for (Transaccion transaccion : transacciones)
